@@ -1,7 +1,7 @@
 {
   "market_regime": "Early Risk-On",
-  "market_ontology": "BTC-Led Risk-On",
-  "aggregate_score": 0.148,
+  "market_ontology": "Early Rotation",
+  "aggregate_score": 0.2,
   "contextual_rules": [
     {
       "rule": "Alt Risk-On Probability",
@@ -11,14 +11,14 @@
     },
     {
       "rule": "BTC-Led Risk-On",
-      "triggered": true,
-      "result": "BTC-Led Risk-On",
+      "triggered": false,
+      "result": "Not triggered",
       "explanation": "ETF/capital flow is supportive while BTC dominance is not yet broadening into alt risk."
     },
     {
       "rule": "On-Chain Leads Macro",
-      "triggered": true,
-      "result": "Early Cycle Watch",
+      "triggered": false,
+      "result": "Not triggered",
       "explanation": "On-chain has improved before macro liquidity has fully confirmed."
     },
     {
@@ -38,19 +38,37 @@
       "triggered": false,
       "result": "Not triggered",
       "explanation": "Sector/narrative rotation is weak and capital flow is not offsetting it."
+    },
+    {
+      "rule": "Macro Liquidity Missing Data",
+      "triggered": true,
+      "result": "Data Gap",
+      "explanation": "Macro Liquidity has no live signals available, so regime confidence is lower."
+    },
+    {
+      "rule": "Capital Flow Missing Data",
+      "triggered": true,
+      "result": "Data Gap",
+      "explanation": "Capital Flow has no live signals available, so regime confidence is lower."
+    },
+    {
+      "rule": "Narrative Strength Missing Data",
+      "triggered": true,
+      "result": "Data Gap",
+      "explanation": "Narrative Strength has no live signals available, so regime confidence is lower."
     }
   ],
   "historical_match": {
     "current_vector": {
-      "macro": 0.14285714285714285,
-      "capital": 0.2,
-      "onchain": 0.25,
+      "macro": 0.0,
+      "capital": 0.0,
+      "onchain": 0.2,
       "narrative": 0.0
     },
     "best_match": {
       "period": "2019 Bear Recovery",
       "regime": "Early Risk-On",
-      "similarity": 0.812,
+      "similarity": 0.856,
       "notes": "Post-capitulation recovery with improving on-chain structure before broad liquidity confirmation.",
       "scores": {
         "macro": 0.1,
@@ -66,7 +84,7 @@
       {
         "period": "2019 Bear Recovery",
         "regime": "Early Risk-On",
-        "similarity": 0.812,
+        "similarity": 0.856,
         "notes": "Post-capitulation recovery with improving on-chain structure before broad liquidity confirmation.",
         "scores": {
           "macro": 0.1,
@@ -81,7 +99,7 @@
       {
         "period": "2024 ETF Regime",
         "regime": "BTC-Led Risk-On",
-        "similarity": 0.719,
+        "similarity": 0.622,
         "notes": "ETF-led demand and BTC dominance mattered more than broad alt rotation.",
         "scores": {
           "macro": 0.1,
@@ -96,7 +114,7 @@
       {
         "period": "2020 QE / Liquidity Expansion",
         "regime": "Risk-On",
-        "similarity": 0.631,
+        "similarity": 0.524,
         "notes": "Macro liquidity impulse dominated; risk assets benefited from easing financial conditions.",
         "scores": {
           "macro": 0.8,
@@ -111,7 +129,7 @@
       {
         "period": "2021 Alt Season",
         "regime": "Alt Risk-On",
-        "similarity": 0.469,
+        "similarity": 0.387,
         "notes": "Broad capital rotation and strong narratives outperformed BTC-led exposure.",
         "scores": {
           "macro": 0.45,
@@ -126,7 +144,7 @@
       {
         "period": "2022 Liquidity Collapse",
         "regime": "Risk-Off",
-        "similarity": 0.161,
+        "similarity": 0.26,
         "notes": "Tightening liquidity, negative capital flow, weak narratives, and deteriorating on-chain structure.",
         "scores": {
           "macro": -0.8,
@@ -141,29 +159,29 @@
     ]
   },
   "confidence": {
-    "label": "High",
-    "score_pct": 75.7,
+    "label": "Medium",
+    "score_pct": 62.8,
     "components": {
       "indicator_alignment_pct": 66.7,
-      "historical_similarity_pct": 81.2,
-      "volatility_regime": "Normal volatility",
-      "volatility_score_pct": 65.0,
-      "data_coverage_pct": 100.0
+      "historical_similarity_pct": 85.6,
+      "volatility_regime": "Unknown volatility regime",
+      "volatility_score_pct": 50.0,
+      "data_coverage_pct": 25.0
     }
   },
   "transition_probabilities": {
-    "Liquidity Expansion": 42,
-    "BTC-Led Risk-On": 52,
-    "Early Rotation": 41,
-    "Narrative Expansion": 37,
-    "Exhaustion": 27,
-    "Transition": 48,
-    "Compression": 17
+    "Liquidity Expansion": 35,
+    "BTC-Led Risk-On": 39,
+    "Early Rotation": 38,
+    "Narrative Expansion": 40,
+    "Exhaustion": 26,
+    "Transition": 53,
+    "Compression": 26
   },
   "historical_outcome": {
     "period": "2019 Bear Recovery",
     "regime": "Early Risk-On",
-    "similarity_pct": 81.2,
+    "similarity_pct": 85.6,
     "btc_forward_30d_median": 12.0,
     "btc_forward_30d_max": 38.0,
     "btc_forward_30d_min": -6.0,
@@ -171,202 +189,71 @@
   },
   "narrative_heatmap": [
     {
-      "narrative": "RWA",
-      "change_pct": 1.47,
-      "strength": "Firming"
+      "narrative": "AI",
+      "change_pct": null,
+      "strength": "Unavailable"
     },
     {
-      "narrative": "DeFi",
-      "change_pct": -1.07,
-      "strength": "Weakening"
+      "narrative": "RWA",
+      "change_pct": null,
+      "strength": "Unavailable"
     },
     {
       "narrative": "Meme",
-      "change_pct": -1.88,
-      "strength": "Weakening"
+      "change_pct": null,
+      "strength": "Unavailable"
     },
     {
-      "narrative": "AI",
-      "change_pct": -0.53,
-      "strength": "Weakening"
+      "narrative": "DeFi",
+      "change_pct": null,
+      "strength": "Unavailable"
     }
   ],
   "layers": {
     "macro": {
       "layer": "Macro Liquidity",
-      "score": 1,
-      "max_score": 7,
-      "ratio": 0.14285714285714285,
-      "status": "Neutral",
-      "signals": [
-        {
-          "indicator": "US10Y",
-          "value": "+2.63%",
-          "score": -1,
-          "signal": "Yields tightening",
-          "detail": "20D change; lower yields support liquidity",
-          "source": "yfinance"
-        },
-        {
-          "indicator": "DXY",
-          "value": "+0.04%",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "20D change; weaker USD is crypto-liquidity friendly",
-          "source": "yfinance"
-        },
-        {
-          "indicator": "Fed Rate",
-          "value": "3.64% (+0.00)",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "latest minus 3 observations",
-          "source": "FRED"
-        },
-        {
-          "indicator": "M2",
-          "value": "+1.49%",
-          "score": 1,
-          "signal": "Money supply expanding",
-          "detail": "3-observation growth",
-          "source": "FRED"
-        },
-        {
-          "indicator": "VIX",
-          "value": "18.4",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "VIX < 18 bullish, > 25 bearish",
-          "source": "yfinance"
-        },
-        {
-          "indicator": "NASDAQ Correlation",
-          "value": "0.29",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "30D BTC/NASDAQ return correlation plus NASDAQ trend",
-          "source": "yfinance"
-        },
-        {
-          "indicator": "Stablecoin Supply Growth",
-          "value": "+1.39%",
-          "score": 1,
-          "signal": "Stablecoin liquidity expanding",
-          "detail": "30D supply growth from DeFiLlama",
-          "source": "DeFiLlama"
-        }
-      ],
+      "score": 0,
+      "max_score": 0,
+      "ratio": 0.0,
+      "status": "Unavailable",
+      "signals": [],
       "metadata": {}
     },
     "capital": {
       "layer": "Capital Flow",
-      "score": 1,
-      "max_score": 5,
-      "ratio": 0.2,
-      "status": "Positive",
-      "signals": [
-        {
-          "indicator": "BTC ETF Flow Proxy",
-          "value": "$+1,841,736,894",
-          "score": 1,
-          "signal": "ETF bid supportive",
-          "detail": "5D signed dollar-volume proxy from spot BTC ETF tickers",
-          "source": "yfinance"
-        },
-        {
-          "indicator": "BTC Dominance",
-          "value": "58.3%",
-          "score": -1,
-          "signal": "BTC dominance defensive",
-          "detail": "BTC dominance <50 bullish for broad risk, >58 defensive",
-          "source": "CoinGecko"
-        },
-        {
-          "indicator": "Exchange Reserve Proxy",
-          "value": "+89",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "Uses 7D exchange net flow as reserve-pressure proxy",
-          "source": "Dune"
-        },
-        {
-          "indicator": "Stablecoin Rotation",
-          "value": "+1.39%",
-          "score": 1,
-          "signal": "Dry powder expanding",
-          "detail": "30D stablecoin supply growth as rotation proxy",
-          "source": "DeFiLlama"
-        },
-        {
-          "indicator": "Sector Rotation",
-          "value": "-0.50% avg (RWA +1.5%, DeFi -1.1%, Meme -1.9%, AI -0.5%)",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "Average 24H category market-cap change across AI/RWA/DeFi/Meme",
-          "source": "CoinGecko"
-        }
-      ],
-      "metadata": {
-        "sector_rotation": {
-          "display": "-0.50% avg (RWA +1.5%, DeFi -1.1%, Meme -1.9%, AI -0.5%)",
-          "average_change_pct": -0.5009542432052193,
-          "leaders": [
-            "RWA +1.5%",
-            "DeFi -1.1%",
-            "Meme -1.9%",
-            "AI -0.5%"
-          ],
-          "narratives": [
-            {
-              "narrative": "RWA",
-              "change_pct": 1.47,
-              "strength": "Firming"
-            },
-            {
-              "narrative": "DeFi",
-              "change_pct": -1.07,
-              "strength": "Weakening"
-            },
-            {
-              "narrative": "Meme",
-              "change_pct": -1.88,
-              "strength": "Weakening"
-            },
-            {
-              "narrative": "AI",
-              "change_pct": -0.53,
-              "strength": "Weakening"
-            }
-          ]
-        }
-      }
+      "score": 0,
+      "max_score": 0,
+      "ratio": 0.0,
+      "status": "Unavailable",
+      "signals": [],
+      "metadata": {}
     },
     "onchain": {
       "layer": "On-chain",
-      "score": 2,
-      "max_score": 8,
-      "ratio": 0.25,
+      "score": 1,
+      "max_score": 5,
+      "ratio": 0.2,
       "status": "Bullish",
       "signals": [
         {
           "indicator": "SOPR (7D MA)",
-          "value": "1.004",
-          "score": 0,
-          "signal": "Neutral realized P/L regime",
-          "detail": "0.98 <= sopr_ma < 1.00 or sopr momentum mixed",
+          "value": "0.966",
+          "score": -1,
+          "signal": "Capitulation / realized losses",
+          "detail": "sopr_ma < 0.98",
           "source": "dune"
         },
         {
           "indicator": "RHODL Ratio (7D MA)",
-          "value": "980",
-          "score": 0,
-          "signal": "Mid-cycle holder balance",
-          "detail": "800 <= rhodl_ma <= 1,800 or momentum not rising",
+          "value": "599",
+          "score": 1,
+          "signal": "Long-horizon accumulation zone",
+          "detail": "rhodl_ma < 800",
           "source": "dune"
         },
         {
           "indicator": "Exchange Flow (7D Sum)",
-          "value": "+89",
+          "value": "+5,018",
           "score": 0,
           "signal": "Balanced exchange pressure",
           "detail": "-8,000 <= 7D net flow <= +8,000",
@@ -374,7 +261,7 @@
         },
         {
           "indicator": "LTH/STH Rotation",
-          "value": "-0.12%",
+          "value": "-0.43%",
           "score": 0,
           "signal": "Holder rotation is neutral",
           "detail": "-0.6% <= lth_ma - sth_ma <= +0.6%",
@@ -382,10 +269,10 @@
         },
         {
           "indicator": "Miner Behaviour (Puell 7D)",
-          "value": "0.933",
-          "score": 0,
-          "signal": "Normal miner revenue regime",
-          "detail": "0.6 <= puell_ma <= 1.35",
+          "value": "0.594",
+          "score": 1,
+          "signal": "Miner revenue stress / undervaluation",
+          "detail": "puell_ma < 0.6",
           "source": "dune"
         }
       ],
@@ -394,53 +281,11 @@
     "narrative": {
       "layer": "Narrative Strength",
       "score": 0,
-      "max_score": 1,
+      "max_score": 0,
       "ratio": 0.0,
-      "status": "Neutral",
-      "signals": [
-        {
-          "indicator": "Sector Rotation",
-          "value": "-0.50% avg (RWA +1.5%, DeFi -1.1%, Meme -1.9%, AI -0.5%)",
-          "score": 0,
-          "signal": "Neutral",
-          "detail": "Average 24H category market-cap change across AI/RWA/DeFi/Meme",
-          "source": "CoinGecko"
-        }
-      ],
-      "metadata": {
-        "sector_rotation": {
-          "display": "-0.50% avg (RWA +1.5%, DeFi -1.1%, Meme -1.9%, AI -0.5%)",
-          "average_change_pct": -0.5009542432052193,
-          "leaders": [
-            "RWA +1.5%",
-            "DeFi -1.1%",
-            "Meme -1.9%",
-            "AI -0.5%"
-          ],
-          "narratives": [
-            {
-              "narrative": "RWA",
-              "change_pct": 1.47,
-              "strength": "Firming"
-            },
-            {
-              "narrative": "DeFi",
-              "change_pct": -1.07,
-              "strength": "Weakening"
-            },
-            {
-              "narrative": "Meme",
-              "change_pct": -1.88,
-              "strength": "Weakening"
-            },
-            {
-              "narrative": "AI",
-              "change_pct": -0.53,
-              "strength": "Weakening"
-            }
-          ]
-        }
-      }
+      "status": "Unavailable",
+      "signals": [],
+      "metadata": {}
     }
   }
 }
